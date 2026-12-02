@@ -1,0 +1,10 @@
+{
+  "epochs": 3,
+  "steps": 12,
+  "batch": 4,
+  "test_size": 128,
+  "mode": "QUICK",
+  "scale": 4,
+  "seed": 403,
+  "lpips": false
+}

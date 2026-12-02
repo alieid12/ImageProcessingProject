@@ -1,0 +1,35 @@
+{
+    "QUICK": {
+        "epochs": 2,
+        "batch_size": 4,
+        "crop_size": 64,
+        "dataset_limit": 10,
+        "degradation_params": {
+            "noise_level": 15,
+            "blur_kernel_size": 3
+        },
+        "device": "cpu"
+    },
+    "STANDARD": {
+        "epochs": 50,
+        "batch_size": 16,
+        "crop_size": 128,
+        "dataset_limit": 100,
+        "degradation_params": {
+            "noise_level": 25,
+            "blur_kernel_size": 5
+        },
+        "device": "cuda"
+    },
+    "RESEARCH": {
+        "epochs": 200,
+        "batch_size": 32,
+        "crop_size": 256,
+        "dataset_limit": null,
+        "degradation_params": {
+            "noise_level": 25,
+            "blur_kernel_size": 7
+        },
+        "device": "cuda"
+    }
+}
